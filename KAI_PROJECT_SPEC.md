@@ -22,7 +22,7 @@ Erik teaches a 14-week design thinking course using personal hydration as a shar
 
 **Stack:**
 - Vanilla HTML + CSS + JS (or React if preferred — Erik is fine either way)
-- Anthropic API (`claude-sonnet-4-20250514`) called client-side
+- Anthropic API (`claude-sonnet-4-6`) called client-side
 - No frameworks beyond what's needed
 - Print-friendly output on every tool
 
